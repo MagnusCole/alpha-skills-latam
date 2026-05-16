@@ -6,3 +6,15 @@ node_modules/
 .env
 .env.local
 *.log
+
+# OpenCode agent workspace (calibration + config, not part of repo)
+.opencode/
+opencode.json
+agent_run.log
+agent_run.err
+
+# Virtual environment
+.venv/
+
+# Agent scratch files (not for repo)
+QUESTIONS.md
