@@ -1,0 +1,19 @@
+repos:
+  - repo: local
+    hooks:
+      - id: lint-skills
+        name: Lint SKILL.md files
+        description: Runs lint_skill.py against changed SKILL.md files
+        entry: python tools/lint_skill.py
+        language: python
+        additional_dependencies: [pyyaml]
+        files: ^skills/.*\.md$
+        pass_filenames: true
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-yaml
+        args: [--unsafe]
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
